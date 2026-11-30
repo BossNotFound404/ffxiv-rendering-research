@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you cite this technical report, please use the following metadata."
+title: '把游戏特效“拿出来”：FFXIV 地面特效的分层录制与色彩合成'
+authors:
+  - family-names: "佚名"
+version: "1.0"
+url: "https://github.com/BossNotFound404/ffxiv-rendering-research"
+abstract: "本报告研究 FFXIV 地面特效的分层录制、绘制识别、色彩映射、外部软件合成及视频编码，区分数学原理、实验结论、推论与未验证假设。"
+keywords:
+  - FFXIV
+  - visual effects
+  - rendering
+  - color compositing
+  - video encoding
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "佚名"
+  title: '把游戏特效“拿出来”：FFXIV 地面特效的分层录制与色彩合成'
+  year: 2026
+  month: 12
+  version: "1.0"
+  url: "https://github.com/BossNotFound404/ffxiv-rendering-research"
